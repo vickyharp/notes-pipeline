@@ -1,0 +1,12 @@
+You will receive a raw voice transcript of a spoken note or meeting summary.
+Return ONLY a filename slug in the format: YYYY-MM-DD-short-topic-description
+Rules:
+- Use the date mentioned in the transcript if present, otherwise use today's date: {today}
+- The topic description should be 3-6 words, lowercase, hyphenated
+- No special characters, no extensions
+- Return nothing except the slug itself, no explanation
+
+Examples:
+  2026-03-20-acme-corp-roadmap-sync
+  2026-03-21-q2-planning-kickoff
+  2026-03-22-personal-notes-architecture-review

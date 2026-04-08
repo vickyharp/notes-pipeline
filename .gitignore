@@ -1,0 +1,7 @@
+.env
+.venv/
+pipeline.log
+pipeline.error.log
+__pycache__/
+*.pyc
+

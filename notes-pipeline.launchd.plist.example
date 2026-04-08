@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- Pick a unique reverse-DNS label (e.g. com.yourname.notes-pipeline) -->
+    <key>Label</key>
+    <string>com.example.notes-pipeline</string>
+
+    <!-- Replace /path/to/notes-pipeline with the real clone path on this Mac -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/path/to/notes-pipeline/.venv/bin/python3</string>
+        <string>/path/to/notes-pipeline/notes_pipeline.py</string>
+    </array>
+
+    <!-- Run every 30 minutes (1800 seconds) -->
+    <key>StartInterval</key>
+    <integer>1800</integer>
+
+    <key>StandardOutPath</key>
+    <string>/path/to/notes-pipeline/pipeline.log</string>
+    <key>StandardErrorPath</key>
+    <string>/path/to/notes-pipeline/pipeline.error.log</string>
+
+    <key>WorkingDirectory</key>
+    <string>/path/to/notes-pipeline</string>
+
+    <!-- API key and NOTES_PIPELINE_DRIVE_ROOT: loaded from .env by the script -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+</dict>
+</plist>
